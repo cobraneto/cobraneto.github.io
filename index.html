@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cobra Neto: guía para cobrar en dólares</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b2a2a;--bg:#f4f8f6;--card:#fff;--tx:#0b2a2a;--mu:#506565;--bd:#d6e2de;--em:#0e9a6a;--sun:#ffd23f;--sunx:#0b2a2a;--hero:#0b2a2a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081a1a;--card:#0f2626;--tx:#e6f1ee;--mu:#9bb3ae;--bd:#1f3a38;--em:#38d39b;--hero:#061414}}
+:root[data-theme="dark"]{--bg:#081a1a;--card:#0f2626;--tx:#e6f1ee;--mu:#9bb3ae;--bd:#1f3a38;--em:#38d39b;--hero:#061414}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:10}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(2.4rem,7.5vw,4.4rem);font-weight:800;letter-spacing:-.025em}
+h2{font-size:clamp(1.8rem,4.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 14px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.hero{background:var(--hero);color:#fff;padding:30px 0 64px}
+.top{font-weight:800;font-family:"Bricolage Grotesque",sans-serif;font-size:1.05rem;margin-bottom:56px}
+.top b{color:var(--sun)}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.lead{font-size:1.22rem;color:#c3dad4;max-width:34em;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--sun);color:var(--sunx);border-radius:14px;padding:17px 28px;font:700 1.05rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.price{display:inline-block;margin-left:16px;font-weight:700;color:#fff}
+.note{font-size:.88rem;color:#9bbdb5;margin-top:16px}
+.sec{padding:64px 0 0}
+.leak{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:26px 22px;margin-top:22px}
+.bar{display:flex;height:46px;border-radius:12px;overflow:hidden;margin:18px 0 14px}
+.bar i{display:block;height:100%}
+.legend{display:grid;gap:8px;font-size:.95rem;color:var(--mu)}
+@media(min-width:640px){.legend{grid-template-columns:1fr 1fr}}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend s{width:12px;height:12px;border-radius:3px;display:inline-block;text-decoration:none}
+.cap{font-size:.8rem;color:var(--mu);margin:12px 0 0}
+.chap{list-style:none;margin:22px 0 0;padding:0;counter-reset:c}
+.chap li{counter-increment:c;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--bd)}
+.chap li::before{content:counter(c);font:800 1.5rem "Bricolage Grotesque",sans-serif;color:var(--em)}
+.chap p{color:var(--mu);margin:4px 0 0}
+.two{display:grid;gap:18px;margin-top:22px}
+@media(min-width:720px){.two{grid-template-columns:1fr 1fr}}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px}
+.box ul{margin:12px 0 0;padding-left:20px;color:var(--mu)}
+.box li{margin-bottom:8px}
+.cover{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:20px 22px;margin-top:22px;color:var(--mu)}
+details{border-top:1px solid var(--bd);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--bd)}
+summary{cursor:pointer;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--em);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--mu)}
+.final{background:var(--hero);color:#fff;border-radius:24px;padding:44px 26px;margin-top:64px;text-align:center}
+.final p{color:#c3dad4;max-width:32em;margin:12px auto 26px}
+.fine{font-size:.8rem;color:var(--mu);padding:30px 0 50px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #4f7a71;margin-left:12px;padding:15px 24px}
+.btn.ghost:hover{border-color:var(--sun);color:var(--sun)}
+@media(max-width:560px){.btn.ghost{margin:12px 0 0}.price{display:block;margin:12px 0 0}}
+/* calculadora */
+.calc{display:grid;gap:0;margin-top:26px;border-radius:24px;overflow:hidden;background:#061414;color:#e6f1ee;border:1px solid #1f3a38}
+@media(min-width:860px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.c-in{padding:26px 22px;display:grid;gap:22px;border-bottom:1px solid #1f3a38}
+@media(min-width:860px){.c-in{border-bottom:0;border-right:1px solid #1f3a38;padding:32px 30px}}
+.c-block{border:0;margin:0;padding:0;min-width:0}
+.c-lab{font:700 .78rem "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8fb3aa;margin-bottom:10px;padding:0}
+.c-amt{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid #2a4a46;padding-bottom:6px}
+.c-amt span{font:700 1.4rem "Bricolage Grotesque",sans-serif;color:#8fb3aa}
+.c-amt input{background:transparent;border:0;color:#fff;font:800 clamp(2.4rem,9vw,3.4rem)/1.1 "Bricolage Grotesque",sans-serif;width:100%;min-width:0;padding:0;outline:0;-moz-appearance:textfield}
+.c-amt input::-webkit-outer-spin-button,.c-amt input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.c-amt:focus-within{border-color:var(--sun)}
+.calc input[type=range]{width:100%;accent-color:#ffd23f;margin:16px 0 4px;height:28px}
+.seg{display:inline-flex;border:1px solid #2a4a46;border-radius:12px;padding:3px;margin-top:10px;gap:3px}
+.seg button{background:transparent;border:0;color:#9bb3ae;font:600 .92rem "DM Sans",sans-serif;padding:9px 16px;border-radius:9px;cursor:pointer}
+.seg button.on{background:#ffd23f;color:#0b2a2a}
+.seg button:focus-visible,.reset:focus-visible,.share:focus-visible,.rt:focus-within{outline:3px solid #ffd23f;outline-offset:2px}
+#routes{display:grid;gap:8px}
+.rt{display:flex;align-items:center;gap:12px;border:1px solid #2a4a46;border-radius:14px;padding:12px 14px;cursor:pointer;transition:border-color .15s,background .15s}
+.rt:hover{border-color:#4f7a71}
+.rt input{position:absolute;opacity:0;pointer-events:none}
+.rt i{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #4f7a71;display:grid;place-items:center}
+.rt.on{border-color:#ffd23f;background:#0d2424}
+.rt.on i{border-color:#ffd23f}
+.rt.on i::after{content:"";width:8px;height:8px;border-radius:50%;background:#ffd23f}
+.rt b{display:block;font-weight:700;font-size:.98rem;line-height:1.25}
+.rt small{display:block;color:#8fb3aa;font-size:.82rem;line-height:1.3}
+.sl{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:baseline;margin-bottom:6px}
+.sl label{font-size:.94rem;color:#c9dcd7}
+.sl output{font:700 .98rem "DM Sans",sans-serif;font-variant-numeric:tabular-nums;color:#ffd23f}
+.sl input{grid-column:1/-1;margin:6px 0 4px}
+.reset{background:transparent;border:0;color:#8fb3aa;font:500 .86rem "DM Sans",sans-serif;text-decoration:underline;cursor:pointer;padding:6px 0;margin-top:4px}
+.reset:hover{color:#fff}
+.c-out{padding:28px 22px 30px;background:linear-gradient(180deg,#0a1f1f,#061414);display:flex;flex-direction:column}
+@media(min-width:860px){.c-out{padding:32px 30px}}
+.c-k{font:700 .78rem "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8fb3aa}
+.c-big{font:800 clamp(3.2rem,12vw,5.2rem)/1 "Bricolage Grotesque",sans-serif;color:#38d39b;margin:6px 0 2px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.c-of{color:#9bb3ae;font-size:.98rem}
+.c-bar{display:flex;height:44px;border-radius:12px;overflow:hidden;margin:22px 0 14px;background:#12302e}
+.c-bar i{display:block;height:100%;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.c-leg{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:.93rem}
+.c-leg li{display:flex;align-items:center;gap:9px;color:#c9dcd7}
+.c-leg s{flex:none;width:12px;height:12px;border-radius:3px;text-decoration:none}
+.c-leg em{margin-left:auto;font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;color:#fff}
+.c-loss{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid #1f3a38}
+.c-lossn{font:800 clamp(1.9rem,6vw,2.6rem)/1.1 "Bricolage Grotesque",sans-serif;color:#ff8a5c;font-variant-numeric:tabular-nums}
+.c-pct{font:800 clamp(1.5rem,5vw,2rem) "Bricolage Grotesque",sans-serif;color:#ffd23f;background:#2a2410;border-radius:12px;padding:6px 14px;font-variant-numeric:tabular-nums}
+.c-ins{color:#c9dcd7;margin:18px 0 20px;font-size:1rem;max-width:30em}
+.share{align-self:flex-start;margin-top:auto;background:transparent;border:2px solid #4f7a71;color:#fff;border-radius:12px;padding:12px 20px;font:700 .95rem "DM Sans",sans-serif;cursor:pointer}
+.share:hover{border-color:#ffd23f;color:#ffd23f}
+.c-copied{font-size:.85rem;color:#9bb3ae;margin:10px 0 0;word-break:break-word}
+.cmp{margin-top:34px}
+.cmp-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 16px;margin-bottom:8px;cursor:pointer;color:var(--tx);font:inherit}
+.cmp-row:hover{border-color:var(--em)}
+.cmp-row.on{border-color:var(--em);box-shadow:0 0 0 2px var(--em) inset}
+.cmp-row:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.cmp-row b{font-weight:700}
+.cmp-row .n{font:800 1.2rem "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.cmp-row .tr{grid-column:1/-1;height:8px;border-radius:6px;background:var(--bd);overflow:hidden}
+.cmp-row .tr i{display:block;height:100%;background:var(--em);border-radius:6px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.cmp-row .tag{display:inline-block;margin-left:8px;font:700 .7rem "DM Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--sun);color:var(--sunx);border-radius:6px;padding:2px 7px;vertical-align:middle}
+.gate{display:grid;gap:18px;align-items:center;background:var(--hero);color:#fff;border-radius:20px;padding:26px 24px;margin-top:26px}
+@media(min-width:760px){.gate{grid-template-columns:1fr auto;padding:30px 34px}}
+.gate h3{color:var(--sun);margin-bottom:6px}
+.gate p{color:#c3dad4;margin:0;max-width:36em}
+@media(prefers-reduced-motion:reduce){.c-bar i,.cmp-row .tr i{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="top">Cobra<b> Neto</b></div>
+  <h1>Que el camino no se coma <em>tu pago</em></h1>
+  <p class="lead">Una guía práctica para freelancers latinoamericanos que cobran a clientes del extranjero: qué opciones existen, cuánto se pierde en cada una, cómo evitar fraudes y qué configuración te conviene.</p>
+  <a class="btn cta" href="#">Quiero la guía</a><a class="btn ghost" href="#calculadora">Calcula cuánto te llega</a><span class="price" id="price"></span>
+  <p class="note" id="note">Guía en PDF con datos comprobados en noviembre de 2026.</p>
+</div></header>
+
+<main class="wrap">
+
+<section class="sec" id="calculadora">
+  <h2>¿Cuánto te llega de verdad?</h2>
+  <p style="color:var(--mu);max-width:38em">Pon cuánto cobras y elige la ruta. Verás qué se queda cada capa por el camino. Los valores iniciales son de referencia: cámbialos por los de tu plataforma.</p>
+
+  <div class="calc">
+    <div class="c-in">
+      <div class="c-block">
+        <label class="c-lab" for="amt">Cobras</label>
+        <div class="c-amt"><span>US$</span><input id="amt" type="number" inputmode="numeric" min="0" max="100000" step="10" value="1000"></div>
+        <input id="amtr" type="range" min="50" max="10000" step="50" value="1000" aria-label="Monto a cobrar">
+        <div class="seg" role="group" aria-label="Frecuencia del cobro">
+          <button type="button" id="f-once" class="on" aria-pressed="true">Una vez</button>
+          <button type="button" id="f-month" aria-pressed="false">Cada mes</button>
+        </div>
+      </div>
+      <fieldset class="c-block routes">
+        <legend class="c-lab">Ruta de cobro</legend>
+        <div id="routes"></div>
+      </fieldset>
+      <div class="c-block">
+        <div class="c-lab">Ajusta las fugas de esta ruta</div>
+        <div class="sl"><label for="s-p">Comisión por recibir</label><output id="o-p"></output><input id="s-p" type="range" min="0" max="20" step="0.1"></div>
+        <div class="sl"><label for="s-f">Margen de cambio</label><output id="o-f"></output><input id="s-f" type="range" min="0" max="10" step="0.1"></div>
+        <div class="sl"><label for="s-w">Comisión por retirar</label><output id="o-w"></output><input id="s-w" type="range" min="0" max="10" step="0.1"></div>
+        <div class="sl"><label for="s-x">Cuota fija</label><output id="o-x"></output><input id="s-x" type="range" min="0" max="60" step="1"></div>
+        <button type="button" class="reset" id="reset">Volver a los valores de referencia</button>
+      </div>
+    </div>
+
+    <div class="c-out" aria-live="polite">
+      <div class="c-k">Te llegan</div>
+      <div class="c-big"><span id="r-net">US$0</span></div>
+      <div class="c-of" id="r-of"></div>
+      <div class="c-bar" id="r-bar" aria-hidden="true"></div>
+      <ul class="c-leg" id="r-leg"></ul>
+      <div class="c-loss">
+        <div><div class="c-k">Se queda por el camino</div><div class="c-lossn" id="r-loss">US$0</div></div>
+        <div class="c-pct" id="r-pct">0%</div>
+      </div>
+      <p class="c-ins" id="r-ins"></p>
+      <button type="button" class="share" id="share">Copiar mi resultado</button>
+      <p class="c-copied" id="copied" hidden></p>
+    </div>
+  </div>
+
+  <div class="cmp">
+    <h3>Las cinco rutas, con tus números</h3>
+    <p class="cap" style="margin:4px 0 14px">Toca una para editarla arriba.</p>
+    <div id="cmp"></div>
+  </div>
+
+  <div class="gate">
+    <div>
+      <h3>¿Y en tu país?</h3>
+      <p>Esta calculadora usa valores generales. La guía compara las rutas país por país en Venezuela, Colombia, Argentina y Perú, con la fecha en que se comprobó cada dato, para que sepas cuál se queda con menos.</p>
+    </div>
+    <a class="btn cta" href="#">Quiero la guía</a>
+  </div>
+  <p class="cap">Los valores iniciales son estimaciones de referencia y no son tarifas oficiales de ninguna plataforma. Cámbialos por los de tu cuenta. Informativo, no es asesoría fiscal, legal ni financiera.</p>
+</section>
+
+<section class="sec">
+  <h2>Cobrar bien no es solo cuestión de comisión</h2>
+  <p style="color:var(--mu);max-width:38em">Entre lo que paga tu cliente y lo que llega a tu cuenta se interponen varias capas. Casi nadie las separa, y por eso casi nadie sabe cuánto pierde de verdad.</p>
+  <div class="leak">
+    <strong>El recorrido de un pago</strong>
+    <div class="bar" aria-hidden="true">
+      <i style="width:70%;background:var(--em)"></i><i style="width:9%;background:#f4a259"></i><i style="width:11%;background:#e76f51"></i><i style="width:6%;background:#8e6bbf"></i><i style="width:4%;background:#6c757d"></i>
+    </div>
+    <div class="legend">
+      <span><s style="background:var(--em)"></s>Lo que llega a tu cuenta</span>
+      <span><s style="background:#f4a259"></s>Comisión por recibir</span>
+      <span><s style="background:#e76f51"></s>Margen de cambio</span>
+      <span><s style="background:#8e6bbf"></s>Comisión por retirar</span>
+      <span><s style="background:#6c757d"></s>Cuotas fijas</span>
+    </div>
+    <p class="cap">Ilustración. Las proporciones no representan cifras reales.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Lo que vas a encontrar dentro</h2>
+  <ol class="chap">
+    <li><div><h3>Dónde se pierde el dinero</h3><p>Las cuatro capas de costes y la única pregunta que importa: cuánto llega a tu cuenta.</p></div></li>
+    <li><div><h3>Las opciones, comparadas</h3><p>Transferencia bancaria, Wise, Payoneer, PayPal y cuentas virtuales, con sus pros, contras y rangos de coste.</p></div></li>
+    <li><div><h3>Mapa por país</h3><p>Venezuela, Colombia, Argentina y Perú: qué plataforma está disponible, cuánto llega de 1.000 dólares y qué dicen las fuentes oficiales.</p></div></li>
+    <li><div><h3>Venezuela: Zinli y Binance</h3><p>Límites, comisiones y condiciones de cada una, y qué implican para cobrar trabajo.</p></div></li>
+    <li><div><h3>Stablecoins para cobrar</h3><p>Cuándo tienen sentido, los riesgos que más dinero hacen perder y una lista de comprobación antes de cobrar.</p></div></li>
+    <li><div><h3>Fraudes frecuentes</h3><p>Siete estafas habituales contra freelancers, las señales de alerta y las reglas que te protegen.</p></div></li>
+    <li><div><h3>Impuestos: cómo preparar tu consulta</h3><p>Preguntas para tu contador, documentos que guardar y errores que evitar, sin dar reglas falsas de ningún país.</p></div></li>
+    <li><div><h3>Tu configuración ideal</h3><p>Pasos según cómo te pagan y una lista de comprobación final.</p></div></li>
+  </ol>
+  <div class="cover"><strong style="color:var(--tx)">Datos comprobados y fechados.</strong> Cada cifra indica si viene de una fuente oficial o de un tercero, y cuándo se comprobó (noviembre de 2026).</div>
+</section>
+
+<section class="sec">
+  <h2>¿Es para ti?</h2>
+  <div class="two">
+    <div class="box"><h3>Sí, si…</h3><ul>
+      <li>Cobras o quieres cobrar a clientes fuera de tu país.</li>
+      <li>Estás en Venezuela, Colombia, Argentina o Perú, o en otro país de la región.</li>
+      <li>Quieres comparar opciones sin leer decenas de blogs.</li>
+      <li>Te preocupan las estafas y los bloqueos de cuenta.</li>
+    </ul></div>
+    <div class="box"><h3>No, si…</h3><ul>
+      <li>Buscas asesoría fiscal o legal personalizada.</li>
+      <li>Esperas consejos de inversión en cripto.</li>
+      <li>Quieres una promesa de que no perderás ni un dólar.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Es asesoría fiscal o legal?</summary><p>No. Explica opciones, costes y riesgos de forma general. Las reglas fiscales y cambiarias dependen de tu país y de tu caso, y la guía te prepara para consultarlas con un profesional local.</p></details>
+  <details><summary>¿En qué formato llega?</summary><p>Es un PDF que recibes al instante tras la compra, para leer en el móvil o el ordenador.</p></details>
+  <details><summary>Las comisiones cambian, ¿la guía se queda vieja?</summary><p>Los rangos de coste son orientativos y la guía indica la fecha de comprobación de cada dato. Te enseña también a verificar la cifra vigente directamente en tu cuenta.</p></details>
+  <details><summary>¿Recomienda alguna plataforma en concreto?</summary><p>No te vende una. Compara las opciones y te da criterios para elegir según cómo te pagan y en qué país vives.</p></details>
+</section>
+
+<section class="final">
+  <h2 style="color:#fff">Cobra con más cabeza</h2>
+  <p id="finalp">Deja tu correo y te aviso cuando la guía esté disponible.</p>
+  <a class="btn cta" href="#">Quiero la guía</a>
+</section>
+
+<p class="fine">Contenido informativo y orientativo. No constituye asesoría fiscal, legal ni de inversión. Las condiciones de cada plataforma cambian: verifícalas siempre en tu propia cuenta.</p>
+</main>
+
+<script>
+var BUY_URL="https://cobraneto.gumroad.com/l/ipjppn";
+var CONTACT_EMAIL="hola.cobraneto@gmail.com";
+var PRICE="15 USD";
+(function(){
+  var ctas=document.querySelectorAll(".cta");
+  for(var i=0;i<ctas.length;i++){
+    if(BUY_URL){ctas[i].href=BUY_URL;ctas[i].textContent="Comprar la guía"}
+    else{ctas[i].href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Quiero la guía de Cobra Neto")+"&body="+encodeURIComponent("Hola, avísame cuando la guía esté disponible.");ctas[i].textContent="Avísame cuando salga"}
+  }
+  if(BUY_URL&&PRICE){document.getElementById("price").textContent=PRICE}
+  if(BUY_URL){document.getElementById("finalp").textContent="Recíbela al instante en PDF y empieza a cobrar con más claridad."}
+})();
+
+/* Calculadora. Valores iniciales de referencia, editables por la persona. */
+(function(){
+  var DEF=[
+    {id:"mkt",n:"Plataforma de freelancers",s:"Tipo Upwork o Fiverr",p:10,f:1.5,w:1,x:0},
+    {id:"pp",n:"PayPal",s:"Cobro internacional",p:5,f:3.5,w:1,x:0},
+    {id:"usd",n:"Cuenta en dólares",s:"Tipo Wise o Payoneer",p:1,f:1,w:1.5,x:0},
+    {id:"stb",n:"Stablecoin y P2P",s:"USDT o USDC, venta entre personas",p:0,f:1.5,w:0.5,x:1},
+    {id:"wire",n:"Transferencia bancaria",s:"SWIFT con bancos intermedios",p:0,f:2.5,w:0,x:30}
+  ];
+  var R=DEF.map(function(r){return {id:r.id,n:r.n,s:r.s,p:r.p,f:r.f,w:r.w,x:r.x}});
+  var S={a:1000,month:false,sel:"mkt"};
+  var C={net:"#38d39b",p:"#f4a259",f:"#e76f51",w:"#8e6bbf",x:"#9aa5ab"};
+  var $=function(i){return document.getElementById(i)};
+  var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function money(n){n=Math.round(n);return "US$"+String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+  function pc(n){return (Math.round(n*10)/10).toString().replace(".",",")+"%"}
+  function calc(r,A){
+    var pl=A*r.p/100,a1=A-pl,fx=a1*r.f/100,a2=a1-fx,wd=a2*r.w/100,a3=a2-wd;
+    var fixed=Math.min(r.x,Math.max(a3,0)),net=Math.max(a3-fixed,0);
+    return {pl:pl,fx:fx,wd:wd,fixed:fixed,net:net,loss:A-net,pct:A>0?(A-net)/A*100:0};
+  }
+  function sel(){for(var i=0;i<R.length;i++)if(R[i].id===S.sel)return R[i]}
+  function tween(el,from,to,fmt){
+    if(reduce||from===to){el.textContent=fmt(to);return}
+    var t0=performance.now(),d=380;
+    (function s(t){var k=Math.min((t-t0)/d,1),e=1-Math.pow(1-k,3);el.textContent=fmt(from+(to-from)*e);if(k<1)requestAnimationFrame(s)})(t0);
+  }
+  var last={net:null,loss:null};
+  function drawRoutes(){
+    var h="";
+    R.forEach(function(r){
+      h+='<label class="rt'+(r.id===S.sel?" on":"")+'"><input type="radio" name="route" value="'+r.id+'"'+(r.id===S.sel?" checked":"")+'><i></i><span><b>'+r.n+'</b><small>'+r.s+'</small></span></label>';
+    });
+    $("routes").innerHTML=h;
+    Array.prototype.forEach.call($("routes").querySelectorAll("input"),function(i){i.addEventListener("change",function(){S.sel=i.value;sync();render()})});
+  }
+  function sync(){
+    var r=sel();
+    $("s-p").value=r.p;$("s-f").value=r.f;$("s-w").value=r.w;$("s-x").value=r.x;
+    drawRoutes();
+  }
+  function render(){
+    var r=sel(),A=S.a,o=calc(r,A);
+    $("o-p").textContent=pc(r.p);$("o-f").textContent=pc(r.f);$("o-w").textContent=pc(r.w);$("o-x").textContent=money(r.x);
+    tween($("r-net"),last.net===null?o.net:last.net,o.net,money);
+    tween($("r-loss"),last.loss===null?o.loss:last.loss,o.loss,money);
+    last.net=o.net;last.loss=o.loss;
+    $("r-pct").textContent=pc(o.pct);
+    $("r-of").textContent="de "+money(A)+(S.month?" al mes":"")+" que paga tu cliente";
+    var seg=[["net","Llega a tu cuenta",o.net],["p","Comisión por recibir",o.pl],["f","Margen de cambio",o.fx],["w","Comisión por retirar",o.wd],["x","Cuota fija",o.fixed]];
+    var b="",l="";
+    seg.forEach(function(s){
+      var w=A>0?s[2]/A*100:0;
+      b+='<i style="width:'+w+'%;background:'+C[s[0]]+'"></i>';
+      if(s[0]==="net"||s[2]>=0.5)l+='<li><s style="background:'+C[s[0]]+'"></s>'+s[1]+'<em>'+money(s[2])+'</em></li>';
+    });
+    $("r-bar").innerHTML=b;$("r-leg").innerHTML=l;
+    var leaks=[["la comisión por recibir",o.pl],["el margen de cambio",o.fx],["la comisión por retirar",o.wd],["la cuota fija",o.fixed]].sort(function(a,b){return b[1]-a[1]});
+    var t="";
+    if(A<=0)t="Escribe cuánto cobras para ver el resultado.";
+    else if(leaks[0][1]<0.5)t="Con estos valores casi no se pierde nada. Comprueba que sean los de tu plataforma.";
+    else t="La fuga más grande es "+leaks[0][0]+": "+money(leaks[0][1])+", un "+pc(leaks[0][1]/A*100)+" de lo que cobras.";
+    if(S.month&&o.loss>0)t+=" Cada mes. Al año son "+money(o.loss*12)+".";
+    $("r-ins").textContent=t;
+    drawCmp();
+    $("copied").hidden=true;
+  }
+  function drawCmp(){
+    var A=S.a,rows=R.map(function(r){return {r:r,o:calc(r,A)}}).sort(function(a,b){return b.o.net-a.o.net});
+    var best=rows[0].r.id,h="";
+    rows.forEach(function(x){
+      var w=A>0?x.o.net/A*100:0;
+      h+='<button type="button" class="cmp-row'+(x.r.id===S.sel?" on":"")+'" data-id="'+x.r.id+'"><span><b>'+x.r.n+'</b>'+(x.r.id===best&&A>0?'<span class="tag">Se queda con menos</span>':"")+'</span><span class="n">'+money(x.o.net)+'</span><span class="tr"><i style="width:'+w+'%"></i></span></button>';
+    });
+    $("cmp").innerHTML=h;
+    Array.prototype.forEach.call($("cmp").querySelectorAll(".cmp-row"),function(b){b.addEventListener("click",function(){S.sel=b.getAttribute("data-id");sync();render();$("s-p").scrollIntoView({block:"center",behavior:reduce?"auto":"smooth"})})});
+  }
+  function setA(v,from){
+    v=Math.max(0,Math.min(100000,Number(v)||0));S.a=v;
+    if(from!=="n")$("amt").value=v;
+    if(from!=="r")$("amtr").value=Math.min(Math.max(v,50),10000);
+    render();
+  }
+  $("amt").addEventListener("input",function(){setA(this.value,"n")});
+  $("amtr").addEventListener("input",function(){setA(this.value,"r")});
+  [["s-p","p"],["s-f","f"],["s-w","w"],["s-x","x"]].forEach(function(k){
+    $(k[0]).addEventListener("input",function(){sel()[k[1]]=Number(this.value);render()});
+  });
+  function freq(m){S.month=m;$("f-once").className=m?"":"on";$("f-month").className=m?"on":"";$("f-once").setAttribute("aria-pressed",!m);$("f-month").setAttribute("aria-pressed",m);render()}
+  $("f-once").addEventListener("click",function(){freq(false)});
+  $("f-month").addEventListener("click",function(){freq(true)});
+  $("reset").addEventListener("click",function(){
+    var d=DEF.filter(function(x){return x.id===S.sel})[0],r=sel();
+    r.p=d.p;r.f=d.f;r.w=d.w;r.x=d.x;sync();render();
+  });
+  $("share").addEventListener("click",function(){
+    var r=sel(),o=calc(r,S.a);
+    var txt="Si cobro "+money(S.a)+(S.month?" al mes":"")+" por "+r.n.toLowerCase()+", me llegan "+money(o.net)+" y se quedan por el camino "+money(o.loss)+" ("+pc(o.pct)+"). Calcula el tuyo: "+location.href.split("#")[0]+"#calculadora";
+    var c=$("copied");
+    function show(m){c.textContent=m;c.hidden=false}
+    try{navigator.clipboard.writeText(txt).then(function(){show("Copiado. Pégalo donde quieras.")},function(){show(txt)})}catch(e){show(txt)}
+  });
+  sync();render();
+})();
+</script>
+</body>
+</html>
