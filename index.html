@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cobra Neto: guía para cobrar en dólares</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="https://gumroad.com/js/gumroad.js"></script><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -182,7 +182,7 @@ details p{margin:10px 0 0;color:var(--mu)}
         <div><div class="c-k">Se queda por el camino</div><div class="c-lossn" id="r-loss">US$0</div></div>
         <div class="c-pct" id="r-pct">0%</div>
       </div>
-      <p class="c-ins" id="r-ins"></p><a class="btn" id="r-buy" href="#" target="_blank" rel="noopener" style="display:block;text-align:center;margin:0 0 14px"></a>
+      <p class="c-ins" id="r-ins"></p><a class="btn gumroad-button" id="r-buy" href="#" target="_blank" rel="noopener" style="display:block;text-align:center;margin:0 0 14px"></a>
       <button type="button" class="share" id="share">Copiar mi resultado</button>
       <p class="c-copied" id="copied" hidden></p>
     </div>
@@ -279,7 +279,7 @@ var PRICE="15 USD";
 (function(){
   var ctas=document.querySelectorAll(".cta");
   for(var i=0;i<ctas.length;i++){
-    if(BUY_URL){ctas[i].href=BUY_URL+"?utm_source=calculadora&utm_medium=cta";ctas[i].textContent="Comprar la guía"}
+    if(BUY_URL){ctas[i].href=BUY_URL+"?utm_source=calculadora&utm_medium=cta";ctas[i].textContent="Comprar la guía";ctas[i].classList.add("gumroad-button")}
     else{ctas[i].href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Quiero la guía de Cobra Neto")+"&body="+encodeURIComponent("Hola, avísame cuando la guía esté disponible.");ctas[i].textContent="Avísame cuando salga"}
   }
   if(BUY_URL&&PRICE){document.getElementById("price").textContent=PRICE}
